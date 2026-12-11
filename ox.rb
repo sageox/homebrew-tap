@@ -5,13 +5,13 @@
 class Ox < Formula
   desc "The hivemind for agentic engineering"
   homepage "https://sageox.ai"
-  version "0.28.0"
+  version "0.29.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sageox/ox/releases/download/v0.28.0/ox_0.28.0_darwin_amd64.tar.gz"
-      sha256 "647564e72b90df7ce64dcca0b10e7b6691f2575647e3c6ea8a822640d76f7886"
+      url "https://github.com/sageox/ox/releases/download/v0.29.0/ox_0.29.0_darwin_amd64.tar.gz"
+      sha256 "89c8c85caf2e63612a209a3cdc14feaab7f9cebfef901f139f9b1d3abe8067af"
 
       define_method(:install) do
         bin.install "ox"
@@ -26,11 +26,12 @@ class Ox < Formula
         bin.install "ox-adapter-droid"
         bin.install "ox-adapter-goose"
         bin.install "ox-adapter-cursor"
+        bin.install "ox-adapter-antigravity"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sageox/ox/releases/download/v0.28.0/ox_0.28.0_darwin_arm64.tar.gz"
-      sha256 "4f576bcd6031a1ef0b17c0acfdc71042e7847c616c9bdd0e03e034572306fe4e"
+      url "https://github.com/sageox/ox/releases/download/v0.29.0/ox_0.29.0_darwin_arm64.tar.gz"
+      sha256 "2162c89b59ef701aada2dfbc91ad2d27b161eef3849999697137f44fc7d0dec9"
 
       define_method(:install) do
         bin.install "ox"
@@ -45,14 +46,15 @@ class Ox < Formula
         bin.install "ox-adapter-droid"
         bin.install "ox-adapter-goose"
         bin.install "ox-adapter-cursor"
+        bin.install "ox-adapter-antigravity"
       end
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sageox/ox/releases/download/v0.28.0/ox_0.28.0_linux_amd64.tar.gz"
-      sha256 "0bec059dd3ec9064b901e5911b4fdeef62006249abc495e2e98daafd6b51ecbe"
+      url "https://github.com/sageox/ox/releases/download/v0.29.0/ox_0.29.0_linux_amd64.tar.gz"
+      sha256 "85cda29c336a117c0ca79c38e3562fd5d380d6d2463d1aac33e0895331aaa1bd"
       define_method(:install) do
         bin.install "ox"
         bin.install "ox-adapter-claude-code"
@@ -66,11 +68,12 @@ class Ox < Formula
         bin.install "ox-adapter-droid"
         bin.install "ox-adapter-goose"
         bin.install "ox-adapter-cursor"
+        bin.install "ox-adapter-antigravity"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sageox/ox/releases/download/v0.28.0/ox_0.28.0_linux_arm64.tar.gz"
-      sha256 "aba24f6bf50436d307557b9efede02b0a2dde660e96ac38dbe6d5eb98b06a3f7"
+      url "https://github.com/sageox/ox/releases/download/v0.29.0/ox_0.29.0_linux_arm64.tar.gz"
+      sha256 "6e206e6be6e2a47f2d47b2686de71d7f5b9e72a1113d2201ef528b7eb193051f"
       define_method(:install) do
         bin.install "ox"
         bin.install "ox-adapter-claude-code"
@@ -84,6 +87,7 @@ class Ox < Formula
         bin.install "ox-adapter-droid"
         bin.install "ox-adapter-goose"
         bin.install "ox-adapter-cursor"
+        bin.install "ox-adapter-antigravity"
       end
     end
   end
