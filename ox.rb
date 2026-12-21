@@ -5,13 +5,13 @@
 class Ox < Formula
   desc "The hivemind for agentic engineering"
   homepage "https://sageox.ai"
-  version "0.30.3"
+  version "0.30.4"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sageox/ox/releases/download/v0.30.3/ox_0.30.3_darwin_amd64.tar.gz"
-      sha256 "d12dd273d3c48864747ac4efc61ccc0ac59b99dcb98b35a0cab308bada6702b9"
+      url "https://github.com/sageox/ox/releases/download/v0.30.4/ox_0.30.4_darwin_amd64.tar.gz"
+      sha256 "fdc4eaf16d5c30a36934a84f5fea5d5254af72d014a62e41a570467e6cc89117"
 
       define_method(:install) do
         bin.install "ox"
@@ -30,8 +30,8 @@ class Ox < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sageox/ox/releases/download/v0.30.3/ox_0.30.3_darwin_arm64.tar.gz"
-      sha256 "4172a8406ec2cd94e2906bcc73dcbbb4bf5c09d189f0c903ce7b14eb5f43fb1e"
+      url "https://github.com/sageox/ox/releases/download/v0.30.4/ox_0.30.4_darwin_arm64.tar.gz"
+      sha256 "384fead79823bcfa304a6a8ccfad3685496511f864bb56ce5266c3528528757f"
 
       define_method(:install) do
         bin.install "ox"
@@ -53,8 +53,8 @@ class Ox < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sageox/ox/releases/download/v0.30.3/ox_0.30.3_linux_amd64.tar.gz"
-      sha256 "dc8c8f0443a0138ff5d0fa34273e3c8e0d6d74d02b09c738c80913f95891dad1"
+      url "https://github.com/sageox/ox/releases/download/v0.30.4/ox_0.30.4_linux_amd64.tar.gz"
+      sha256 "2b3055fe45454df23c9c94e29d87e5f9ede2e333661296b2e7b4c575cdc22f67"
       define_method(:install) do
         bin.install "ox"
         bin.install "ox-adapter-claude-code"
@@ -72,8 +72,8 @@ class Ox < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sageox/ox/releases/download/v0.30.3/ox_0.30.3_linux_arm64.tar.gz"
-      sha256 "c128420decedd4da011bf6375d79f54bddb92240dab2d5eae1eb35f00b10c13a"
+      url "https://github.com/sageox/ox/releases/download/v0.30.4/ox_0.30.4_linux_arm64.tar.gz"
+      sha256 "e5f6c8b55a160675bd013348b94a8363b331c87b28a864b5996a348e28fab909"
       define_method(:install) do
         bin.install "ox"
         bin.install "ox-adapter-claude-code"
